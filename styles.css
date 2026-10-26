@@ -1,30 +1,34 @@
-/* ---------- Colors: change these to re-theme the whole site ---------- */
+/* ---------- Colors: change these to re-theme the whole site ----------
+   Palette inspired by refire.heycusp.com: near-black ink, off-white,
+   neutral greys, deep-sea teal, and a dusty rose highlight. */
 :root {
-  --bg: #f7f8fa;
-  --bg-alt: #eef2f4;
+  --bg: #fefefe;
+  --bg-alt: #f3f3f3;
   --surface: #ffffff;
-  --text: #1f2a37;
-  --muted: #5b6878;
-  --border: #dde3e9;
-  --accent: #0f766e;        /* teal */
-  --accent-soft: #d5efec;
-  --accent-2: #c2703d;      /* warm terracotta highlight */
-  --accent-2-soft: #f7e6da;
-  --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 4px 16px rgba(16, 24, 40, .06);
+  --text: #060508;
+  --muted: #555555;
+  --border: #d0d0d0;
+  --accent: #0f7584;        /* deep teal */
+  --accent-soft: #e3f2f3;
+  --accent-2: #8a5252;      /* dusty rose (deepened for contrast on white) */
+  --accent-2-soft: #f5ebeb;
+  --on-accent: #fefefe;     /* text on solid accent buttons */
+  --shadow: 0 1px 2px rgba(6, 5, 8, .04), 0 4px 16px rgba(6, 5, 8, .06);
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --bg: #0f1720;
-  --bg-alt: #131d28;
-  --surface: #182330;
-  --text: #e6ebf0;
-  --muted: #9aa8b6;
-  --border: #263445;
-  --accent: #4fd1c5;
-  --accent-soft: #163c3c;
-  --accent-2: #f0a46e;
-  --accent-2-soft: #3a2a1f;
-  --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 16px rgba(0, 0, 0, .25);
+  --bg: #060508;
+  --bg-alt: #0d0c10;
+  --surface: #151417;
+  --text: #fefefe;
+  --muted: #8e8e8e;
+  --border: #2a2a2a;
+  --accent: #72e4e5;        /* glowing teal */
+  --accent-soft: #0d2a2e;
+  --accent-2: #c39797;      /* dusty rose */
+  --accent-2-soft: #2a1f20;
+  --on-accent: #060508;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 16px rgba(0, 0, 0, .35);
   color-scheme: dark;
 }
 
@@ -99,10 +103,8 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
   background: var(--surface); color: var(--text); border: 1px solid var(--border);
 }
 .btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
-.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-:root[data-theme="dark"] .btn.primary { color: #0f1720; }
-.btn.primary:hover { filter: brightness(1.08); color: #fff; }
-:root[data-theme="dark"] .btn.primary:hover { color: #0f1720; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn.primary:hover { filter: brightness(1.08); color: var(--on-accent); }
 .btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------- Sections ---------- */
@@ -141,7 +143,7 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
   background: var(--surface); color: var(--muted); border: 1px solid var(--border);
 }
 .filter:hover { color: var(--accent); border-color: var(--accent); }
-.filter.active { background: var(--accent); color: var(--surface); border-color: var(--accent); }
+.filter.active { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 
 /* ---------- About ---------- */
 .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; }
