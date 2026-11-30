@@ -35,6 +35,14 @@ window.SITE = {
   // status examples: "In progress", "Launching Q1 2027", "Research phase"
   current: [
     {
+      title: "Controlled Salesforce Deployments with GitHub & CLI",
+      status: "In progress",
+      org: "Peer project",
+      dates: "2026 – present",
+      description: "Built a source-controlled release process with a peer for a RevOps sales funnel prototype, using GitHub as the system of record and Salesforce CLI for deployments. Every change goes through a feature branch, a validate-only deploy, and pull request approval, with a defined rollback path.",
+      tags: ["Salesforce", "Release Management", "GitHub", "Salesforce CLI"],
+    },
+    {
       title: "AI-Assisted Business Automation",
       status: "Learning & building",
       org: "Independent",
